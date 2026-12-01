@@ -1,0 +1,32 @@
+brand,candle,size,stated_oz,price_usd,stated_burn_low_hours,stated_burn_high_hours,usd_per_hour_at_longest_stated_burn,seller,source_url,checked_on,stated_burn_relation,usd_per_hour_at_stated_minimum,cost_at_minimum_relation,included_in_point_comparison
+Byredo,Peyote Poem,240 g,8.5,95.00,60,60,1.58,Brand site,https://www.byredo.com/us_en/p/peyote-poem-candle-240g,2026-11-05,quoted_duration,,,true
+Trudon,Balmoral Classic,270 g,9.5,140.00,55,60,2.33,Brand site,https://trudon.com/us_en/balmoral-classic-candle-270g.html,2026-11-05,range,,,true
+LAFCO,Lavender Flower Signature,15.5 oz,15.5,120.00,90,90,1.33,Brand site,https://www.lafco.com/scented-candle/lavender-flower-signature-155oz-candle,2026-11-05,quoted_duration,,,true
+LAFCO,Champagne Classic,6.5 oz,6.5,56.00,50,50,1.12,Brand site,https://www.lafco.com/scented-candle/champagne-classic-scented-candle,2026-11-05,quoted_duration,,,true
+Skandinavisk,SKOG,200 g,7.1,55.00,50,50,1.10,Brand site,https://www.skandinavisk.com/en-us/skog-scented-candle.html,2026-11-05,quoted_duration,,,true
+Skandinavisk,SKOG,350 g,12.3,79.00,50,50,1.58,Brand site,https://www.skandinavisk.com/en-us/skog-scented-candle-350g.html,2026-11-05,quoted_duration,,,true
+Rituals,The Ritual of Ayurveda,290 g,10.2,35.00,,50,0.70,Brand site,https://www.rituals.com/en-us/the-ritual-of-ayurveda-scented-candle-1116151.html,2026-11-05,up_to,,,true
+Penhaligon's,Halfeti,200 g,7.1,90.00,32,32,2.81,Brand site,https://www.penhaligons.com/us/en/p/halfeti-candle-200g--000000000065220175,2026-11-05,quoted_duration,,,true
+IKEA,LOTSFÅGEL,3¼ in wide,,3.99,20,20,0.20,Brand site,https://www.ikea.com/us/en/p/lotsfagel-scented-candle-in-glass-red-berries-light-pink-90608452/,2026-11-05,quoted_duration,,,true
+Threshold,Black Label Lidded Jar,8 oz,8,10.00,30,30,0.33,Target,https://www.target.com/p/8oz-lidded-glass-jar-black-label-cedarwood-musk-candle-threshold-8482/-/A-82082691,2026-11-05,quoted_duration,,,true
+Threshold,Black Label 3-Wick Ceramic Jar,15 oz,15,22.00,20,20,1.10,Target,https://www.target.com/p/15oz-ceremic-jar-3-wick-black-lable-cedarwood-musk-candle-threshold-8482/-/A-82082697,2026-11-05,quoted_duration,,,true
+Hearth & Hand with Magnolia,2-Wick Jar with Wooden Lid,12 oz,12,14.99,35,35,0.43,Target,https://www.target.com/p/2-wick-glass-with-wooden-lid-jar-candle-cream-12oz-hearth-hand-with-magnolia/-/A-95107628,2026-11-05,quoted_duration,,,true
+Project 62,Matte Ceramic Candle,14 oz,14,15.00,30,30,0.50,Target,https://www.target.com/p/14oz-matte-ceramic-candle-lavender-38-eucalyptus-lavender-project-62-8482/-/A-86250328,2026-11-05,quoted_duration,,,true
+Yankee Candle,Original Large Jar,22 oz,22,19.99,150,150,0.13,Target,https://www.target.com/p/original-large-jar-sage-and-citrus-candle-22oz-yankee-candle/-/A-93964420,2026-11-05,quoted_duration,,,true
+Yankee Candle,Signature Large Tumbler,20 oz,20,19.99,80,80,0.25,Target,https://www.target.com/p/signature-large-tumbler-autumn-wreath-candle-20oz-yankee-candle/-/A-94725186,2026-11-05,quoted_duration,,,true
+WoodWick,Medium Hourglass Jar,9.7 oz,9.7,16.99,50,50,0.34,Target,https://www.target.com/p/woodwick-medium-hourglass-jar-candle-9-7oz/-/A-94924268,2026-11-05,quoted_duration,,,true
+Chesapeake Bay Candle,Large 3-Wick Candle,14.5 oz,14.5,19.99,36,36,0.56,Target,https://www.target.com/p/chesapeake-bay-candle-3-wick-candle-with-lid-golden-waves/-/A-94924292,2026-11-05,quoted_duration,,,true
+Chesapeake Bay Candle,Medium Candle,8 oz,8,14.99,51,51,0.29,Target,https://www.target.com/p/-/-/A-94860149,2026-11-05,quoted_duration,,,true
+Capri Blue,Signature Volcano Jar,19 oz,19,34.99,,85,0.41,Target,https://www.target.com/p/capri-blue-signature-volcano-jar-candle-19oz-white/-/A-94845266,2026-11-05,up_to,,,true
+Capri Blue,Petite Volcano Jar,8 oz,8,24.99,,40,0.62,Target,https://www.target.com/p/capri-blue-signature-volcano-jar-candle-8oz-white/-/A-94845273,2026-11-05,up_to,,,true
+Glade,3-Wick Jar,6.8 oz,6.8,6.29,30,30,0.21,Target,https://www.target.com/p/glade-3-wick-glass-jar-candles-tranquil-lavender-38-aloe-6-8oz-30-hour-burn-time/-/A-94882233,2026-11-05,quoted_duration,,,true
+NEST New York,Moroccan Amber Classic,8.1 oz,8.1,50.00,50,60,0.83,Ulta,https://www.ulta.com/p/moroccan-amber-classic-candle-pimprod2034027?sku=2601204,2026-11-05,range,,,true
+Apotheke,Charcoal 3-Wick,26 oz,26,84.00,,80,1.05,Ulta,https://www.ulta.com/p/charcoal-scented-candle-mkt77008420?sku=77006515,2026-11-05,up_to,,,true
+Root Candles,Legacy Collection,10.5 oz,10.5,22.99,,70,0.33,Ulta,https://www.ulta.com/p/legacy-collection-luxury-scented-candle-french-vanilla-mkt77006052?sku=77009582,2026-11-05,up_to,,,true
+Root Candles,Legacy Collection,6.3 oz,6.3,17.99,,44,0.41,Ulta,https://www.ulta.com/p/legacy-collection-luxury-scented-candle-myrrh-honey-mkt77006061?sku=77009572,2026-11-05,up_to,,,true
+Vacation,Vacation Perfumed Candle,6 oz,6,42.00,50,50,0.84,Ulta,https://www.ulta.com/p/vacation-by-vacation-perfumed-candle-pimprod2057353?sku=2654354,2026-11-05,quoted_duration,,,true
+Vacation,High Ceiling Resort Lobby,8 oz,8,38.00,85,85,0.45,Ulta,https://www.ulta.com/p/high-ceiling-resort-lobby-candle-pimprod2042320?sku=2619009,2026-11-05,quoted_duration,,,true
+ULTA Beauty Collection,Wool & Tonka Soy Blend,11 oz,11,11.25,,30,0.38,Ulta,https://www.ulta.com/p/wool-tonka-soy-blend-candle-pimprod2046273?sku=2624798,2026-11-05,up_to,,,true
+Snif,Sweet Ash,8.5 oz,8.5,46.00,50,,,Ulta,https://www.ulta.com/p/sweet-ash-scented-candle-pimprod2043083?sku=2621749,2026-11-05,at_least,0.92,upper_bound_on_maker_claim,false
+Homesick,New York City Candle,13.75 oz,13.75,29.95,60,80,0.37,Brand site,https://homesick.com/products/new-york-city-candle,2026-11-09,range,,,true
+P.F. Candle Co.,Teakwood & Tobacco Standard Candle,7.2 oz,7.2,24.00,40,50,0.48,Brand site,https://pfcandleco.com/collections/teakwood-tobacco/products/teakwood-tobacco-standard-candle,2026-11-09,range,,,true
